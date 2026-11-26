@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local-only environment overrides (note: .env is intentionally tracked for this prototype)
+.env.local
+.env.*.local
+
+# Logs, OS, and local editor/agent folders
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.gemini/
+.agents/
