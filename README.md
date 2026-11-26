@@ -75,3 +75,4 @@ The seeded 12-week market prices are made-up values for demonstration purposes a
 - `supabase/migrations/` — Ordered PostgreSQL schema, seed data, ranking view, and account/trigger migrations
 - `supabase/functions/` — `chat` Edge Function (`chat/index.ts`) and deployment guide (`README.md`)
 - `atomicdust.com-design.md` — Design system tokens and component guidelines
+
